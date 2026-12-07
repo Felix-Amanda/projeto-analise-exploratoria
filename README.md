@@ -10,11 +10,7 @@ Investigar as medidas corporais de três espécies de pinguins da Antártica (Ad
 
 ## Integrantes
 
-| Nome | Atividades |
-|---|---|
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
+Amanda Cristina Roxo Felix
 
 ## Base de dados
 
