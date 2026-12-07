@@ -1,6 +1,6 @@
 # Análise Exploratória de Dados: Morfologia de Pinguins do Arquipélago Palmer
 
-## Apresentação
+## Apresentacao
 
 Projeto de Análise Exploratória de Dados (EDA) desenvolvido em Python, cobrindo desde a escolha e a validação da base até a interpretação dos resultados, com estatística descritiva, visualizações e teste de hipótese. Todo o trabalho está no notebook `notebooks/analise_exploratoria.ipynb`, escrito em português, com código comentado e explicações em Markdown.
 
@@ -49,7 +49,7 @@ projeto-analise-exploratoria/
 - **Pergunta 2:** nadadeira e massa têm correlação de Pearson de 0,87 (R² = 0,76; cerca de 50 g por mm de nadadeira). Comprimento e profundidade do bico têm correlação geral negativa (r = −0,24), mas positiva dentro de cada espécie (0,39 a 0,65), um caso de paradoxo de Simpson.
 - **Pergunta 3:** teste t de Welch com H0: μ_machos = μ_fêmeas, α = 0,05. Machos Adelie: 4.043 g em média; fêmeas: 3.369 g. t = 13,13; gl ≈ 135,7; valor-p ≈ 6,4 × 10⁻²⁶; diferença de 675 g (IC 95%: 573 a 776 g); d de Cohen ≈ 2,17. Rejeita-se H0. Os testes de Student e de Mann-Whitney confirmam a decisão.
 
-## Conclusões
+## Conclusoes
 
 As espécies são morfologicamente distintas, e ignorar a espécie pode levar a conclusões enganosas. Há dimorfismo sexual marcante em massa corporal na espécie Adelie, e também nas outras duas espécies na análise complementar. Limitações: espécie e ilha estão fortemente confundidas, a seleção dos indivíduos não está descrita, o período é curto (2007 a 2009) e a região é única. Os resultados descrevem associações e não mecanismos.
 
