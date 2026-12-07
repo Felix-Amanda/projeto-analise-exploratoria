@@ -30,7 +30,7 @@ Amanda Cristina Roxo Felix
 
 Pandas, NumPy, Matplotlib, Seaborn e SciPy (mais Jupyter para executar o notebook).
 
-## Estrutura do repositório
+## Estrutura do repositorio
 
 ```
 projeto-analise-exploratoria/
